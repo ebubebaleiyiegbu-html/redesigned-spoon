@@ -1,0 +1,8 @@
+//* Firstly i will need to create two pages
+1. Login pages
+2. Dashboard page
+
+the login page will have a form with username and password field.
+(An if statement to check if the username and password are correct.) if correct show dashboard else show invalid credentials.
+
+if login is successful hide login page and show dashboard page

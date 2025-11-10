@@ -1,0 +1,29 @@
+body.dark-mode {
+    background-color: #121212;
+    color: #f8f9fa;
+}
+.sidebar {
+    background-color: rgb(65, 61, 57);
+    height: 100vh;
+    transition: background-color 0.3s;
+}
+.sidebar h5 {
+    color: #f8f9fa;
+}
+.dark-mode .sidebar {
+   background-color: #1f1f1f;
+
+}
+.sidebar a {
+    display: block;
+    padding: 10px 15px;
+    color: #f5eeee;
+    text-decoration: none;
+}
+.sidebar a:hover {
+    background-color: #ddd;
+    border-radius: 5px;
+}
+.dark-mode .sidebar a:hover {
+    background-color: #333;
+}
